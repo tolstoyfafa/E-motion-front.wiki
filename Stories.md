@@ -26,6 +26,5 @@
 - En tant qu’administrateur je voudrai pouvoir voir la liste des véhicules  
 - En tant qu’administrateur je voudrais pouvoir faire une recherche par type de véhicule  
 - En tant qu’administrateur je voudrais pouvoir modifier une location  
-- En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / éditer un véhicule   
-- En tant qu’administrateur je voudrai pouvoir voir la liste des véhicules  
+- En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / éditer un véhicule    
 - En tant qu’administrateur je voudrai pouvoir rechercher un véhicule ou un type de véhicule  

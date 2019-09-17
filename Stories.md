@@ -1,12 +1,12 @@
 ## Voici la listes des Users stories:
-
+_**-Utilisateur Anonyme**_
 - En tant qu'utilisateur anonyme je voudrais pouvoir m'inscrire facilement  
 - En tant qu’utilisateur anonyme je voudrais pouvoir voir la liste des véhicules  
 - En tant qu’utilisateur anonyme je voudrais pouvoir faire une recherche par type de véhicule 
 - En tant qu'utilisateur anonyme je voudrais pouvoir me connecter  
 
 -----------------
- 
+ **-Utilisateur Connecté**
 - En tant qu'utilisateur connecté je voudrais pouvoir me connecter et me déconnecter  
 - En tant qu'utilisateur connecté je voudrais pouvoir éditer mon profil a tout moment  
 - En tant qu'utilisateur connecté je voudrais pouvoir consulter mon historique des locations  
@@ -16,7 +16,7 @@
 - En tant qu’utilisateur connecté je voudrai pouvoir consulter mes points de fidélité  
 
 -----------------
-
+**-Administateur**
 - En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / modifier un utilisateur   
 - En tant qu’administrateur je voudrais pouvoir répondre a une demande utilisateur pour son profil  
 - En tant qu’administrateur je voudrais pouvoir voir la liste des utilisateurs  

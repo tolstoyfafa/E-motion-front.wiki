@@ -1,8 +1,8 @@
 # Bienvenu sur le e-Motion-front wiki!:
 
-## Team Motus*
+## Team Motus
 
-## *Collaborateurs
+## Collaborateurs
 
 Kevin Alves, Adrien Stupnicki, 
 Fayçal Bordjah, Ibrahim Coulibaly

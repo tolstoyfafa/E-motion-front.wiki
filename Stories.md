@@ -23,9 +23,9 @@
 - En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / modifier un utilisateur   
 - En tant qu’administrateur je voudrais pouvoir répondre a une demande utilisateur pour son profil  
 - En tant qu’administrateur je voudrais pouvoir voir la liste des utilisateurs  
-- En tant qu’administrateur je voudrais pouvoir voir la liste des véhicules  
+- En tant qu’utilisateur je voudrais pouvoir voir la liste des véhicules  
+- En tant qu’utilisateur je voudrais pouvoir faire une recherche par type de véhicule  
 - En tant qu’administrateur je voudrais pouvoir modifier une location  
-- En tant qu’administrateur je voudrais pouvoir ajouter/supprimer un véhicule  
-- En tant qu’administrateur je voudrais pouvoir éditer les informations d'un véhicule  
+- En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / éditer un véhicule   
 - En tant qu’administrateur je voudrai pouvoir voir la liste des véhicules  
 - En tant qu’administrateur je voudrai pouvoir rechercher un véhicule ou un type de véhicule  

@@ -1,5 +1,5 @@
 ## Voici la listes des Users stories:
-_**-Utilisateur Anonyme**_
+**-Utilisateur Anonyme**
 - En tant qu'utilisateur anonyme je voudrais pouvoir m'inscrire facilement  
 - En tant qu’utilisateur anonyme je voudrais pouvoir voir la liste des véhicules  
 - En tant qu’utilisateur anonyme je voudrais pouvoir faire une recherche par type de véhicule 

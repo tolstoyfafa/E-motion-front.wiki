@@ -20,7 +20,7 @@
 -----------------
 
 **- Administateur**
-- En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / modifier un utilisateur   
+- En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / modifier / consulter un utilisateur   
 - En tant qu’administrateur je voudrais pouvoir répondre a une demande utilisateur pour son profil  
 - En tant qu’administrateur je voudrais pouvoir voir la liste des utilisateurs  
 - En tant qu’administrateur je voudrai pouvoir voir la liste des véhicules  

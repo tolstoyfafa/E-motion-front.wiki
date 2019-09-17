@@ -17,8 +17,7 @@
 
 -----------------
 
-- En tant qu’administrateur je voudrais pouvoir ajouter/supprimer un utilisateur  
-- En tant qu’administrateur je voudrais pouvoir modifier un utilisateur  
+- En tant qu’administrateur je voudrais pouvoir ajouter / supprimer / modifier un utilisateur   
 - En tant qu’administrateur je voudrais pouvoir répondre a une demande utilisateur pour son profil  
 - En tant qu’administrateur je voudrais pouvoir voir la liste des utilisateurs  
 - En tant qu’administrateur je voudrais pouvoir voir la liste des véhicules  

@@ -1,5 +1,5 @@
-## Bienvenu sur le E-motion-front wiki!:
-# Voici la listes des Users stories:
+#Bienvenu sur le E-motion-front wiki!:
+## Voici la listes des Users stories:
 
 - En tant qu'utilisateur anonyme je voudrais pouvoir m'inscrire facilement  
 - En tant qu’utilisateur anonyme je voudrais pouvoir voir la liste des véhicules  
